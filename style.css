@@ -88,7 +88,7 @@ h1{ font-family:var(--serif); font-size:40px; line-height:1.14; font-weight:500;
 .subtitle{ font-family:var(--serif); color:var(--muted); font-size:21px; font-style:italic; margin:0 0 28px; text-align:left; text-wrap:balance; }
 h2{ font-family:var(--serif); font-size:26px; font-weight:500; margin:48px 0 12px; }
 h3{ font-family:var(--serif); font-size:20px; font-weight:500; margin:26px 0 4px; }
-p{ margin:0 0 17px; text-align:justify; -webkit-hyphens:auto; hyphens:auto; }
+p{ margin:0 0 17px; text-align:justify; -webkit-hyphens:none; hyphens:none; }
 ul{ padding-left:22px; margin:0 0 17px; }
 li{ margin-bottom:9px; }
 .lead{ font-size:21.5px; line-height:1.62; }
